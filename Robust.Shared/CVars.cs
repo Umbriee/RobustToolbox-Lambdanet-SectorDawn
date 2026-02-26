@@ -808,13 +808,13 @@ namespace Robust.Shared
         /// Name of the game server. This shows up in the launcher and potentially parts of the UI.
         /// </summary>
         public static readonly CVarDef<string> GameHostName =
-            CVarDef.Create("game.hostname", "MyServer", CVar.ARCHIVE | CVar.REPLICATED | CVar.SERVER);
+            CVarDef.Create("game.hostname", "Sector Dawn", CVar.ARCHIVE | CVar.REPLICATED | CVar.SERVER);
 
         /// <summary>
         /// Description of the game server in the launcher.
         /// </summary>
         public static readonly CVarDef<string> GameDesc =
-            CVarDef.Create("game.desc", "Just another server, don't mind me!", CVar.SERVERONLY);
+            CVarDef.Create("game.desc", "Come, sit around the fire. Hell knows it will get worse.", CVar.SERVERONLY);
 
         /// <summary>
         /// If a grid is shrunk to include no more tiles should it be deleted.
